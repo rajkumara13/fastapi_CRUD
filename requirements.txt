@@ -1,0 +1,15 @@
+# 1. Backend Dependencies (Python)
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+cryptography
+pydantic
+
+# 2. Frontend Dependencies (Node.js)
+axios
+react
+react-dom
+vite
+@vitejs/plugin-react
+oxlint
